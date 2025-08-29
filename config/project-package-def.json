@@ -1,0 +1,17 @@
+{
+    "orgName": "Lightweight - Certificate Store v2 - Scratch Org (v63.0)",
+    "edition" : "Developer",
+    "features": [
+        "EnableSetPasswordInApi"
+    ],
+    "language": "en_US",
+    "country": "GB",
+    "settings": {
+        "lightningExperienceSettings": {
+            "enableS1DesktopEnabled": true
+        },
+        "mobileSettings": {
+            "enableS1EncryptedStoragePref2": false
+        }
+    }   
+}

@@ -1,0 +1,30 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "v64.0 - 2.0.0",
+      "versionNumber": "2.0.0.NEXT",
+      "path": "force-app/package",
+      "default": true,
+      "package": "Lightweight - Certificate Store v2",
+      "versionDescription": "An Apex Certificate Storage Solution that is managable through an API. The solution encrypts and binds public/private key pairs to a an Org Id. Keys are not visible to end user, cannot be (mass) exported and not be tranferred to different orgs.",
+      "ancestorVersion": "HIGHEST",
+      "dependencies": [
+        {
+          "package": "Lightweight - Apex Unit Test Util v2@2.5.0-1"
+        }
+      ]
+    }
+  ],
+  "name": "lightweight-certificate-store-v2",
+  "namespace": "certstore",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "64.0",
+  "packageAliases": {
+    "Lightweight - Apex Unit Test Util v2@2.5.0-1": "04tP3000000rUmLIAU",
+    "Lightweight - Certificate Store v2": "0HoP300000000uTKAQ",
+    "Lightweight - Certificate Store v2@0.1.0-3": "04tP30000011TIjIAM",
+    "Lightweight - Certificate Store v2@0.1.0-4": "04tP3000001BEyLIAW",
+    "Lightweight - Certificate Store v2@0.1.0-5": "04tP3000001BoCDIA0",
+    "Lightweight - Certificate Store v2@2.0.0-1": "04tP3000001PufxIAC"
+  }
+}

@@ -1,0 +1,1 @@
+sf org assign permset --name "Lightweight_Certificate_Store_Admin"
